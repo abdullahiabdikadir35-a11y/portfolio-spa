@@ -1,0 +1,13 @@
+.add-project-form {
+  margin-bottom: 2rem;
+}
+.add-project-form input,
+.add-project-form textarea {
+  display: block;
+  margin: 0.5rem auto;
+  width: 300px;
+  padding: 0.5rem;
+}
+.add-project-form button {
+  padding: 0.5rem 1rem;
+}
